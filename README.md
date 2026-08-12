@@ -45,6 +45,13 @@ The application helps manage books, search books, issue books to students, and h
 | VS Code | Development environment |
 | Git & GitHub | Version control |
 
+
+## How to run
+Compile: javac -cp ".;..\lib\mysql-connector-j.26.7.0.jar" *.java
+Run :  java -cp ".;..\lib\mysql-connector-j.26.7.0.jar" Main
+
+
+
 ## 🗂️ Project Structure
 
 ```text
